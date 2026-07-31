@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+html,
+body {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+}
+
+body {
+  background: url('/bg_0.png') center center / cover no-repeat fixed;
+}
